@@ -1,38 +1,27 @@
-.App {
-  text-align: center;
-}
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.container {
   display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.window { /* ChatWindow.jsx의 최상위 클래스 이름 */
+    flex-grow: 1; /* 남은 공간을 모두 차지하도록 확장 */
+    overflow-y: auto; /* 내용이 넘치면 스크롤 생성 */
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* MessageInput 컨테이너는 고정된 크기를 갖도록 설정 */
+.message-input-container {
+    flex-shrink: 0; /* 크기가 줄어들지 않도록 고정 */
 }
+
+/* .container {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+} */
+
+

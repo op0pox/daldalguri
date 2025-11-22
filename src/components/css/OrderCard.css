@@ -1,0 +1,152 @@
+/* OrderCard.css */
+
+/* OrderCard가 들어갈 외부 말풍선 스타일 */
+.message-bubble.bot.order-message-shell {
+    padding: 0;
+    background-color: transparent;
+    box-shadow: none;
+    max-width: 90%; /* 좀 더 넓게 사용 */
+    overflow: hidden;
+}
+
+.order-card-container {
+    width: 100%;
+    background-color: #ffffff; 
+    border-radius: 18px; 
+    overflow: hidden; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* 상단 텍스트 */
+.order-intro-text {
+    padding: 15px 20px 10px; 
+    margin: 0;
+    font-size: 0.9em;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* 제품 상세 카드 */
+.product-card {
+    display: flex;
+    padding: 15px 20px;
+    align-items: center;
+    border-bottom: 1px solid #eee; /* 버튼과 분리 */
+}
+
+.product-image-box {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-details {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-title {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 3px;
+    color: #333;
+}
+
+.product-location {
+    font-size: 0.8em;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+/* 가격 및 수량 조절 행 */
+.price-quantity-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.product-price {
+    font-size: 1em;
+    font-weight: bold;
+    color: #4A90E2; /* 브랜드 색상 */
+}
+
+/* 수량 조절 버튼 */
+.quantity-control {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.quantity-control button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: #f9f9f9;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.1s;
+}
+.quantity-control button:hover:enabled {
+    background: #e5e5e5;
+}
+.quantity-control button:disabled {
+    cursor: not-allowed;
+    color: #aaa;
+}
+
+.quantity-display {
+    padding: 0 10px;
+    font-weight: 500;
+    font-size: 0.9em;
+}
+
+/* 하단 액션 버튼 영역 */
+.action-buttons {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px 20px;
+    gap: 10px;
+}
+
+.action-buttons button {
+    flex: 1;
+    padding: 12px 0;
+    border: none;
+    border-radius: 10px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.action-buttons button:hover {
+    opacity: 0.9;
+}
+
+.reexplore-button {
+    background-color: #d32f2f; /* 빨간색 계열 */
+    color: white;
+}
+
+.checkout-button {
+    background-color: #388e3c; /* 녹색 계열 */
+    color: white;
+}

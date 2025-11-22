@@ -1,0 +1,147 @@
+/* .message-input-container {
+    display: flex;
+    align-items: center;
+    background-color: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 24px;
+    padding: 10px 12px;
+    width: 100%;
+    gap: 8px;
+    box-sizing: border-box;
+} */
+
+/* .input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+} */
+
+
+.message-textarea {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 15px;
+    color: #333;
+    padding: 8px 0;
+    resize: none;
+    font-family: inherit;
+    line-height: 1.5;
+    max-height: 120px;
+    overflow-y: auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.message-textarea::placeholder {
+    color: #999;
+}
+
+.message-textarea:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.icon-button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+    background-color: transparent;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+.option-button img,
+.mic-button img {
+    width: 20px;
+    height: 20px;
+}
+
+.option-button:hover,
+.mic-button:hover {
+    background-color: #e9ecef;
+}
+
+.send-button {
+    background-color: #3b5bdb;
+}
+
+.send-button img {
+    width: 16px;
+    height: 16px;
+}
+
+.send-button:hover:not(:disabled) {
+    background-color: #4b6cff;
+}
+
+.send-button:disabled {
+    background-color: #ced4da;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.message-input-wrapper {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.message-input-container {
+    display: flex;
+    align-items: center;
+
+    background-color: #f8f9fa00;
+    border: 1px solid #e0e0e0;
+    border-radius: 30px;
+    padding: 10px 12px;
+    width: 96%;
+    gap: 8px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+
+    margin-left: 2%;
+
+
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+    margin-bottom: 10px;
+}
+
+
+/* ------------------ */
+.option-popup {
+    position: absolute;
+    left: 10px; 
+    bottom: 55px; 
+    
+    display: flex;
+    flex-direction: column;
+    width: 150px;
+    padding: 8px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+}
+
+.options-popup button {
+    background: none;
+    border: none;
+    text-align: left;
+    padding: 8px 10px;
+    margin: 2px 0;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.options-popup button:hover {
+    background-color: #f0f0f0;
+}

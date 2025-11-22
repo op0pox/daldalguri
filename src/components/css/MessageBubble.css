@@ -1,0 +1,150 @@
+/* MessageBubble.css */
+
+/* 1. 전체 메시지 컨테이너 스타일 */
+.message-container {
+    display: flex;
+    margin: 5px 0;
+}
+
+/* 사용자 메시지는 오른쪽 정렬 */
+.message-container.user {
+    justify-content: flex-end;
+}
+
+/* 서버 메시지는 왼쪽 정렬 (기본값) */
+.message-container.bot {
+    justify-content: flex-start;
+}
+
+
+/* 2. 메시지 버블 자체 스타일 */
+.message-bubble {
+    max-width: 80%;
+    padding: 10px 12px;
+    border-radius: 20px;
+    line-height: 1.4;
+    word-break: break-word; /* 긴 단어가 잘리지 않게 처리 */
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+    margin-bottom: 3px;
+}
+
+.message-text {
+    margin: 0;
+}
+
+/* 사용자 메시지 스타일 */
+.message-bubble.user {
+    background-color: #007aff; /* 파란색 계열 */
+    color: white;
+    /* 오른쪽 모서리를 더 뾰족하게 */
+    border-bottom-right-radius: 3px; 
+}
+
+/* 서버(AI) 메시지 스타일 */
+.message-bubble.bot {
+    background-color: #e5e5ea; /* 회색 계열 */
+    color: #333;
+    /* 왼쪽 모서리를 더 뾰족하게 */
+    border-bottom-left-radius: 3px; 
+}
+
+/* 로딩 표시기 스타일 (ChatWindow 내부) */
+.loading-indicator {
+    padding-left: 15px;
+    color: #888;
+    font-style: italic;
+}
+
+/* ------------------------------------ */
+
+.message-bubble.user .message-text { 
+    color: white; /* 👈 우선순위를 높여 흰색을 강제 적용 */
+}
+
+.message-bubble.bot.card-message-shell {
+    padding: 0; /* 카드 UI가 직접 padding을 갖도록 외부 padding 제거 */
+    background-color: transparent; /* 카드 형태는 말풍선 배경색을 투명하게 */
+    box-shadow: none; /* 외부 그림자 제거 */
+    border-radius: 20px;
+    max-width: 85%; /* 일반 텍스트보다 카드를 더 넓게 쓸 수 있음 */
+    overflow: hidden; /* 내부 카드가 넘치지 않도록 */
+}
+
+.card-message-container {
+    width: 100%;
+    /* 실제 카드 메시지 배경 */
+    background-color: #ffffff; 
+    border-radius: 18px; 
+    padding-bottom: 0; /* 버튼 영역이 아래에 붙도록 */
+    overflow: hidden; 
+}
+
+/* 카드 상단 텍스트 */
+.card-intro-text {
+    padding: 15px 20px 10px; 
+    margin: 0;
+    font-size: 0.95em;
+    color: #333;
+}
+
+/* 가로 스크롤 카드 리스트 */
+.card-list-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+    padding: 0 20px 15px 20px; /* 좌우 패딩 */
+    /* 스크롤바 숨기기 (선택 사항) */
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+}
+.card-list-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* 개별 카드 스타일 */
+.interactive-card {
+    min-width: 150px; /* 카드 최소 너비 */
+    max-width: 180px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-info {
+    padding: 10px;
+    flex-grow: 1;
+}
+
+.card-title {
+    font-size: 1em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.card-image {
+    width: 100%;
+    height: 100px; /* 고정 높이 */
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* 카드 버튼 스타일 */
+.card-button {
+    width: 100%;
+    padding: 10px 0;
+    margin-top: auto; /* info 영역이 길어지면 버튼이 아래로 밀리도록 */
+    background-color: #4A90E2; /* 파란색 버튼 */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 0 0 12px 12px; /* 하단 모서리만 둥글게 */
+    transition: background-color 0.2s;
+}
+
+.card-button:hover {
+    background-color: #3a7bd5;
+}
